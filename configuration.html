@@ -49,15 +49,17 @@
       <li class="sub"><a href="#infantry-at-target">3. Infantry at target (%)</a></li>
       <li class="sub"><a href="#road-convoys">4. Road supply convoys (%)</a></li>
       <li class="sub"><a href="#rail-movements">5. Rail supply movements (%)</a></li>
-      <li class="sub"><a href="#en-route-multiplier">6. En-route multiplier</a></li>
-      <li class="sub"><a href="#far-away-multiplier">7. Far-away multiplier</a></li>
-      <li class="sub"><a href="#en-route-distance">8. En-route distance (km)</a></li>
-      <li class="sub"><a href="#mission-coverage">9. Mission coverage (km)</a></li>
-      <li class="sub"><a href="#activation-margin">10. Activation margin (km)</a></li>
-      <li class="sub"><a href="#deactivation-margin">11. Deactivation margin (km)</a></li>
-      <li class="sub"><a href="#air-combat-multiplier">12. Air combat ground asset multiplier</a></li>
-      <li class="sub"><a href="#max-ground-objects">13. Maximum ground objects</a></li>
-      <li class="sub"><a href="#local-ground-cap">14. Local ground object cap</a></li>
+      <li class="sub"><a href="#river-ships">6. River supply ships (%)</a></li>
+      <li class="sub"><a href="#en-route-multiplier">7. En-route multiplier</a></li>
+      <li class="sub"><a href="#far-away-multiplier">8. Far-away multiplier</a></li>
+      <li class="sub"><a href="#en-route-distance">9. En-route distance (km)</a></li>
+      <li class="sub"><a href="#mission-coverage">10. Mission coverage (km)</a></li>
+      <li class="sub"><a href="#side-multipliers">11. Friendly and Enemy unit multipliers</a></li>
+      <li class="sub"><a href="#activation-margin">12. Activation margin (km)</a></li>
+      <li class="sub"><a href="#deactivation-margin">13. Deactivation margin (km)</a></li>
+      <li class="sub"><a href="#air-combat-multiplier">14. Air combat ground asset multiplier</a></li>
+      <li class="sub"><a href="#max-ground-objects">15. Maximum ground objects</a></li>
+      <li class="sub"><a href="#local-ground-cap">16. Local ground object cap</a></li>
       <li class="sub"><a href="#cap-order">Order and priority</a></li>
       <li><a href="#aircraft-spawn">Aircraft spawn settings</a></li>
       <li class="sub"><a href="#vwp">1. Virtual waypoint (VWP)</a></li>
@@ -71,6 +73,10 @@
       <li class="sub"><a href="#decrowding-formula">1. Formula</a></li>
       <li class="sub"><a href="#crowding-coefficient">2. Crowding Coefficient</a></li>
       <li class="sub"><a href="#minimum-aircraft">3. Minimum Aircraft Number Before De-crowding</a></li>
+      <li><a href="#difficulty">Difficulty settings</a></li>
+      <li class="sub"><a href="#starting-conditions">1. Starting conditions</a></li>
+      <li class="sub"><a href="#aaa-ai-difficulty">2. AAA AI difficulty</a></li>
+      <li><a href="#mission-detail-levels">Mission detail levels</a></li>
     </ul>
   </aside>
 
@@ -91,6 +97,8 @@
 
     <section id="ground-spawn">
       <h2>Ground object spawn settings</h2>
+      <p><strong>Mission detail.</strong> Low, Medium, High and Ultra each set the Ground object spawn and Aircraft spawn settings listed in the <a href="#mission-detail-levels">table</a>.</p>
+
       <h3 id="equipment-at-target">1. Equipment at target (%)</h3>
       <p>How much of the ground equipment (tanks, vehicles, guns) at a target is shown in the mission. For example, if a tank battalion has 40 tanks and Equipment at target is set to 50%, 20 will spawn in the mission.</p>
 
@@ -106,31 +114,38 @@
       <h3 id="rail-movements">5. Rail supply movements (%)</h3>
       <p>How many of the supply trains are shown in the mission.</p>
 
-      <h3 id="en-route-multiplier">6. En-route multiplier</h3>
+      <h3 id="river-ships">6. River supply ships (%)</h3>
+      <p>How many of the river supply ships are shown in the mission.</p>
+
+      <h3 id="en-route-multiplier">7. En-route multiplier</h3>
       <p>Scales down the ground objects placed near your route, compared with those at the target. A lower value means fewer objects along the way.</p>
 
-      <h3 id="far-away-multiplier">7. Far-away multiplier</h3>
+      <h3 id="far-away-multiplier">8. Far-away multiplier</h3>
       <p>Scales down the ground objects placed far from your route, compared with those at the target. A lower value means fewer objects away from where you fly.</p>
 
-      <h3 id="en-route-distance">8. En-route distance (km)</h3>
+      <h3 id="en-route-distance">9. En-route distance (km)</h3>
       <p>How close to your route an object must be to count as en-route rather than far-away.</p>
 
-      <h3 id="mission-coverage">9. Mission coverage (km)</h3>
+      <h3 id="mission-coverage">10. Mission coverage (km)</h3>
       <p>How far around your mission area ground objects are spawned.</p>
 
-      <h3 id="activation-margin">10. Activation margin (km)</h3>
+      <h3 id="side-multipliers">11. Friendly and Enemy unit multipliers</h3>
+      <p>Scale the infantry, equipment and road supply convoys of each side separately. This trades friendly troop representation for performance benefit, while adding more represented enemy units you can attack. This can be useful at low mission detail settings, at the cost of slightly distorting the visual balance of force. For example, an enemy multiplier of 1.2 turns 50 represented enemy infantry into 60.</p>
+      <p>When paired, the two values add up to 2.0. Unpair them to set each side freely.</p>
+
+      <h3 id="activation-margin">12. Activation margin (km)</h3>
       <p>Ground units start to spawn when you come within this distance of them. Artillery can use a longer margin because its range is long, and there are few of them, so they rarely cause serious performance problems.</p>
 
-      <h3 id="deactivation-margin">11. Deactivation margin (km)</h3>
+      <h3 id="deactivation-margin">13. Deactivation margin (km)</h3>
       <p>Ground units are removed once you are farther than this distance from them, and it must be larger than the activation margin. Artillery can use a longer margin for the same reasons.</p>
 
-      <h3 id="air-combat-multiplier">12. Air combat ground asset multiplier</h3>
+      <h3 id="air-combat-multiplier">14. Air combat ground asset multiplier</h3>
       <p>Scales down the ground objects generated in intercept and air superiority patrol missions, so that ground objects do not slow down an air battle. For example, at 0.5, half of the usual ground objects are generated.</p>
 
-      <h3 id="max-ground-objects">13. Maximum ground objects</h3>
+      <h3 id="max-ground-objects">15. Maximum ground objects</h3>
       <p>The most ground objects allowed in the whole mission. If the mission has more, the extra objects are removed.</p>
 
-      <h3 id="local-ground-cap">14. Local ground object cap</h3>
+      <h3 id="local-ground-cap">16. Local ground object cap</h3>
       <p>The most ground objects allowed to be active at the same time at any one spot, as if you were standing there. It prevents crowded spots, such as large battles, from slowing the game down.</p>
 
       <h3 id="cap-order">Order and priority</h3>
@@ -184,6 +199,62 @@
 
       <h3 id="minimum-aircraft">3. Minimum Aircraft Number Before De-crowding</h3>
       <p><i>A</i> is how many aircraft within 25 km are allowed before the penalty starts. A lower value spreads flights out more aggressively, and a higher value tolerates bigger concentrations.</p>
+    </section>
+    <section id="difficulty">
+      <h2>Difficulty settings</h2>
+      <h3 id="starting-conditions">1. Starting conditions</h3>
+      <p>On the New Campaign screen, you can adjust the initial strength of each side.</p>
+      <ul>
+        <li>Starting ground strength: scales the troops and equipment of every ground formation.</li>
+        <li>Daily ground replacements: scales the amount of troops and equipment each side receives every day to the depot.</li>
+        <li>Daily aircraft replacements: scales the amount of aircraft (of each type) each side receives every day to the depot.</li>
+        <li>Daily ammunition and fuel: scales the ammunition and fuel each side receives every day to the depot.</li>
+        <li>Starting aircraft per squadron: adds or removes aircraft in each squadron.</li>
+        <li>Starting guns per AAA garrison: adds or removes guns in each AAA garrison.</li>
+      </ul>
+      <p>The last two accept tenths. For example, +0.5 gives about half of the squadrons one extra aircraft. +1.5 gives all squadrons one extra aircraft, and another for about half of the squadrons. A squadron or AAA garrison that starts with aircraft or guns never drops below one or exceeds its maximum capacity.</p>
+
+      <h3 id="aaa-ai-difficulty">2. AAA AI difficulty</h3>
+      <p>Sets the gunner skill of Friendly and Enemy AAA separately. Each gun draws its skill from the chosen level.</p>
+      <table>
+        <thead><tr><th>Level</th><th>Low</th><th>Medium</th><th>High</th></tr></thead>
+        <tbody>
+          <tr><td>Ultra low</td><td>80%</td><td>15%</td><td>5%</td></tr>
+          <tr><td>Low</td><td>50%</td><td>25%</td><td>25%</td></tr>
+          <tr><td>Medium</td><td>25%</td><td>50%</td><td>25%</td></tr>
+          <tr><td>High</td><td>25%</td><td>25%</td><td>50%</td></tr>
+          <tr><td>Ultra high</td><td>5%</td><td>15%</td><td>80%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mission-detail-levels">
+      <h2>Mission detail levels</h2>
+      <table>
+        <thead><tr><th>Setting</th><th>Low</th><th>Medium</th><th>High</th><th>Ultra</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#equipment-at-target">Equipment at target (%)</a></td><td>20</td><td>30</td><td>40</td><td>60</td></tr>
+          <tr><td><a href="#aaa">AAA (%)</a></td><td>50</td><td>75</td><td>75</td><td>100</td></tr>
+          <tr><td><a href="#infantry-at-target">Infantry at target (%)</a></td><td>4</td><td>6</td><td>8</td><td>12</td></tr>
+          <tr><td><a href="#road-convoys">Road supply convoys (%)</a></td><td>30</td><td>50</td><td>50</td><td>50</td></tr>
+          <tr><td><a href="#rail-movements">Rail supply movements (%)</a></td><td>50</td><td>50</td><td>50</td><td>50</td></tr>
+          <tr><td><a href="#river-ships">River supply ships (%)</a></td><td>50</td><td>100</td><td>100</td><td>100</td></tr>
+          <tr><td><a href="#en-route-multiplier">En-route multiplier</a></td><td>0.4</td><td>0.5</td><td>0.5</td><td>0.67</td></tr>
+          <tr><td><a href="#far-away-multiplier">Far-away multiplier</a></td><td>0.2</td><td>0.25</td><td>0.25</td><td>0.33</td></tr>
+          <tr><td><a href="#en-route-distance">En-route distance (km)</a></td><td>10</td><td>10</td><td>15</td><td>20</td></tr>
+          <tr><td><a href="#mission-coverage">Mission coverage (km)</a></td><td>15</td><td>20</td><td>30</td><td>40</td></tr>
+          <tr><td><a href="#side-multipliers">Friendly / Enemy unit multiplier</a></td><td>0.8 / 1.2</td><td>0.9 / 1.1</td><td>1.0 / 1.0</td><td>1.0 / 1.0</td></tr>
+          <tr><td><a href="#air-combat-multiplier">Air combat ground asset multiplier</a></td><td>0.4</td><td>0.5</td><td>0.5</td><td>0.6</td></tr>
+          <tr><td><a href="#max-ground-objects">Maximum ground objects</a></td><td>500</td><td>750</td><td>1000</td><td>1500</td></tr>
+          <tr><td><a href="#local-ground-cap">Local ground object cap</a></td><td>100</td><td>150</td><td>200</td><td>300</td></tr>
+          <tr><td><a href="#vwp-spacing">Virtual waypoint spacing (km)</a></td><td>22</td><td>22</td><td>20</td><td>20</td></tr>
+          <tr><td><a href="#intercept-vwp-spacing">Intercept Virtual Waypoint spacing (km)</a></td><td>15</td><td>15</td><td>10</td><td>10</td></tr>
+          <tr><td><a href="#vwp-pruning">Virtual Waypoint Pruning Distance (km)</a></td><td>20</td><td>25</td><td>30</td><td>40</td></tr>
+          <tr><td><a href="#vwp-slack">Virtual Waypoint Time Slack (min)</a></td><td>0</td><td>3</td><td>5</td><td>7</td></tr>
+          <tr><td><a href="#aircraft-activation">Aircraft activation distance (km)</a></td><td>23</td><td>25</td><td>25</td><td>25</td></tr>
+          <tr><td><a href="#aircraft-deactivation">Aircraft deactivation distance (km)</a></td><td>25</td><td>30</td><td>30</td><td>30</td></tr>
+        </tbody>
+      </table>
     </section>
   </div>
 </div>
