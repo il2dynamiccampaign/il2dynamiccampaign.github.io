@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.1.2-beta.1",
-    "date": "2026-12-04",
+    "version": "0.1.2-beta.2",
+    "date": "2026-12-13",
     "downloads": [
       {
         "label": "Download ZIP",
-        "url": "https://github.com/il2dynamiccampaign/il2dynamiccampaign.github.io/releases/download/v0.1.2-beta.1/I2DC-0.1.2-beta.1.zip"
+        "url": "https://github.com/il2dynamiccampaign/il2dynamiccampaign.github.io/releases/download/v0.1.2-beta.2/I2DC-0.1.2-beta.2.zip"
       }
     ]
   }
