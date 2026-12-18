@@ -67,9 +67,19 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-menu:hover > .nav-dropdown, .nav-menu:focus-within > .nav-dropdown { display: block; }
 .site-nav .nav-dropdown a { display: block; border: 0; border-radius: 0; background: transparent; padding: 8px 16px; white-space: nowrap; }
 .site-nav .nav-dropdown a:hover, .site-nav .nav-dropdown .nav-menu:hover > a { background: var(--button-hover); }
+.site-nav .nav-dropdown a:not([href]) { cursor: default; }
 .nav-dropdown .nav-menu > a::after { content: "\203A"; float: right; margin-left: 18px; color: var(--muted); }
+/* Phones and narrow windows: no hover menus; a tap opens the menu as a full-width list (static/nav.js). */
 @media (hover: none), (max-width: 860px) {
+  .site-nav { position: relative; }
+  .site-nav > .nav-menu { position: static; }
   .nav-dropdown { display: none !important; }
+  .site-nav > .nav-menu.open > .nav-dropdown { display: block !important; top: calc(100% + 6px); left: 0; right: 0; min-width: 0; }
+  .site-nav .nav-menu.open .nav-flyout { display: block !important; position: static; min-width: 0; padding: 0 0 4px 16px; border: 0; box-shadow: none; background: transparent; }
+  .site-nav .nav-dropdown a { white-space: normal; }
+  .site-nav .nav-dropdown a:not([href]) { color: var(--muted); }
+  .nav-dropdown .nav-menu > a::after { content: none; }
+  .site-nav > .nav-menu.open > a::after { content: " \25B4"; }
 }
 .button.primary { background: var(--primary); border-color: var(--primary-line); }
 .button.primary:hover { background: #b85a3d; }

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intercept | IL-2 Dynamic Campaign</title>
+<meta name="description" content="A dynamic campaign for IL-2 Great Battles">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="IL-2 Dynamic Campaign, home">
+    <img src="logo.png" alt="" width="46" height="46">
+    <span><span class="eyebrow">IL-2 GREAT BATTLES</span><span class="brand-title">Dynamic Campaign</span></span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <div class="nav-menu">
+      <a href="scenarios.html">Scenarios</a>
+      <ul class="nav-dropdown">
+        <li class="nav-menu"><a href="scenarios.html#battle-of-stalingrad">Battle of Stalingrad</a>
+          <ul class="nav-dropdown nav-flyout">
+            <li><a href="scenario-operation-fischreiher.html">Operation Fischreiher</a></li>
+            <li><a href="scenario-operation-uranus.html">Operation Uranus</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="nav-menu">
+      <a href="tutorial.html" aria-current="page">Tutorial</a>
+      <ul class="nav-dropdown">
+        <li><a href="tutorial.html">Installation and getting started</a></li>
+        <li class="nav-menu"><a tabindex="0">Missions</a>
+          <ul class="nav-dropdown nav-flyout">
+            <li><a href="tutorial-air-superiority-patrol.html">Air superiority patrol</a></li>
+            <li><a href="tutorial-intercept.html">Intercept</a></li>
+            <li><a href="tutorial-scramble.html">Scramble</a></li>
+            <li><a href="tutorial-escort.html">Escort</a></li>
+            <li><a href="tutorial-ground-attack.html">Ground attack</a></li>
+            <li><a href="tutorial-airfield-attack.html">Airfield attack</a></li>
+            <li><a href="tutorial-bridge-attack.html">Bridge attack</a></li>
+            <li><a href="tutorial-railway-station-attack.html">Railway station attack</a></li>
+            <li><a href="tutorial-supply-attack.html">Supply attack</a></li>
+            <li><a href="tutorial-reconnaissance.html">Reconnaissance</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <a href="configuration.html">Configuration Guide</a>
+    <a href="gameplay.html">Gameplay Mechanisms</a>
+    <a href="download.html">Download</a>
+    <a href="roadmap.html">Roadmap</a>
+  </nav>
+</header>
+<main class="page">
+<section class="hero">
+  <h1>Intercept</h1>
+</section>
+
+<section>
+  <h2>Planning</h2>
+  <div class="split">
+    <div>
+      <p>Choose "Intercept," set "Radius from home (km)," and tick the enemy aircraft types or categories that you want to intercept. With a longer radius, you will get more intercept mission offers, but your mission might become harder, as the enemy becomes harder to locate accurately at long range.</p>
+    </div>
+    <figure>
+      <img src="images/fig-intercept-planning.webp" alt="The flight planner with an 80 km intercept radius and selected enemy aircraft types">
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Intercept offer</h2>
+  <div class="split">
+    <figure>
+      <img src="images/fig-intercept-offer.webp" alt="The intercept opportunity dialog with the reported enemy course and the interception course">
+    </figure>
+    <div>
+      <p>During Resolve turn, enemy flights may be spotted by ground observers or by friendly flights already in the air. If a matching enemy flight is reported within your radius, you are offered an interception mission. If no matching enemy shows up, you may not get an offer. You can either accept the mission or decline it. A new report might come later in the same turn.</p>
+      <p>Before you accept, consider:</p>
+      <ul>
+        <li><strong>Distance:</strong> a far interception point leaves more time for the enemy to change course, and for errors in the report to grow.</li>
+        <li><strong>Strength:</strong> check the reported number and escort. Can your flight take them on?</li>
+        <li><strong>Inbound or returning:</strong> an enemy heading toward your lines is more valuable, as stopping it may also prevent a strike. An enemy returning home is more predictable, as it is likely to hold its course home. An inbound enemy may reach its target area before the interception point.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Finding the enemy</h2>
+  <div class="split">
+    <div>
+      <p>When you fly the mission in IL-2, the enemy might not be exactly where you expect. Your target may change course before you meet it, and the reported identification, heading, or speed can contain errors. Other details, such as the exact number of enemy aircraft and whether they have escort, may also not be accurate. If you cannot find your target, look around.</p>
+    </div>
+    <figure>
+      <img src="images/fig-intercept-contact.webp" alt="A Soviet fighter closing on German aircraft in IL-2">
+    </figure>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>IL-2 Dynamic Campaign is an unofficial community project. It is not affiliated with or endorsed by 1C Game Studios.</p>
+</footer>
+<script src="nav.js"></script>
+<script src="slides.js"></script>
+<script src="lightbox.js"></script>
+</body>
+</html>
